@@ -1,1 +1,1 @@
-SQL scripts for querying and analyzing the supply chain datasetز
+SQL scripts for querying and analyzing the supply chain dataset
